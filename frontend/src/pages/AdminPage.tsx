@@ -57,7 +57,7 @@ export default function AdminPage() {
   }
 
   return (
-    <div>
+    <div style={{ backgroundColor: '#fff8e7', padding: '16px' }}>
       <h2>Kelola Data Mahasiswa (Admin)</h2>
 
       {editId !== null && (
