@@ -36,7 +36,7 @@ export default function InputPage() {
   }
 
   return (
-    <div>
+    <div style={{ backgroundColor: '#eef6ff', padding: '16px' }}>
       <h2>Input Data Mahasiswa</h2>
       <form onSubmit={handleSubmit}>
         <div>
